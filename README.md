@@ -18,9 +18,10 @@ Previously, I worked at SAP, Capgemini, Huawei, and Tianfu Jiangxi Laboratory, d
 |---|---|
 | 🥈 Silver Medal — Sichuan Provincial AI Vocational Skills Competition | OpenAI Pathway Completion Certification |
 | 🏅 Third Prize — Sichuan Provincial AI Vocational Skills Competition | Oxford AI and Digital Transformation |
-| 🥉 Third Place — Chengdu AI Vocational Skills Competition | TOGAF |
-| 💡 Two AI Patents | PMP |
-| 🤝 Core Member of the PMI Volunteer Team | National Senior Information Systems Project Manager |
+| 🥉 Third Place — Chengdu AI Vocational Skills Competition | AI Trainer — Occupational Skills Certification |
+| 💡 Two AI Patents | TOGAF |
+| 🤝 Core Member of the PMI Volunteer Team | PMP |
+| | National Senior Information Systems Project Manager |
 
 <a name="open-ai-course"></a>
 
