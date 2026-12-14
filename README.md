@@ -56,4 +56,4 @@ Powered by the **OpenAI Agents SDK**, the solution includes a **[Windows desktop
 
 https://github.com/user-attachments/assets/56ea37af-b991-48ce-9274-f33ba5539508
 
-[View repository](https://github.com/jeromezhao-zhaojunxue/formtopart-studio) · **[Download Windows EXE](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** · [Architecture](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/blob/main/architecture.md) · **[▶ Watch demo](https://jeromezhao-zhaojunxue.github.io/formtopart-studio/)**
+[**View repository**](https://github.com/jeromezhao-zhaojunxue/formtopart-studio) · [Download Windows EXE](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe) · [Architecture](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/blob/main/architecture.md) · [▶ Watch demo](https://jeromezhao-zhaojunxue.github.io/formtopart-studio/)
