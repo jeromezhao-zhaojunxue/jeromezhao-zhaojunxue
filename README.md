@@ -4,7 +4,7 @@
 
 **Agentic Systems · Enterprise AI Integration · Digital Transformation**
 
-[Open AI Course](#open-ai-course) · [Featured AI Project](#featured-ai-project)
+[Open AI Course](#open-ai-course) · [Open-Source AI Project](#open-source-ai-project)
 
 ## About Me
 
@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/91fc4947-938a-4ca4-9fed-257aac4f7e9e
 
 **[Course repository](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology)** · [Download slides](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/Agentic-System-Building-Methodology.pptx) · [Word transcript](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/Agentic-System-Building-Methodology.docx) · [Captions (SRT)](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/English.srt) · [Captions (VTT)](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology/raw/refs/heads/main/docs/English.vtt)
 
-<a name="featured-ai-project"></a>
+<a name="open-source-ai-project"></a>
 
 ## 🚀 Open-Source AI Project
 
