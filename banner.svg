@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 210" width="1080" height="210">
+<defs><linearGradient id="a"><stop stop-color="#0a1932"/><stop offset="1" stop-color="#094753"/></linearGradient></defs>
+<rect width="1080" height="210" rx="20" fill="url(#a)"/>
+<g fill="none" stroke="#49d8c1" stroke-width="3"><path opacity="1" d="M740 105l74 -51 74 51 -74 51Z"/><path opacity="0.85" d="M770 105l74 -51 74 51 -74 51Z"/><path opacity="0.7" d="M800 105l74 -51 74 51 -74 51Z"/><path opacity="0.55" d="M830 105l74 -51 74 51 -74 51Z"/><path opacity="0.4" d="M860 105l74 -51 74 51 -74 51Z"/></g>
+<g fill="#91ffdf"><circle cx="740" cy="105" r="7"/><circle cx="814" cy="54" r="7"/><circle cx="814" cy="156" r="7"/><circle cx="1008" cy="105" r="7"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="48" y="82" fill="#77ecd5" font-size="24" letter-spacing="4">ENTERPRISE AI</text><text x="44" y="155" fill="white" font-size="64" font-weight="700">Jerome Zhao</text></g></svg>
