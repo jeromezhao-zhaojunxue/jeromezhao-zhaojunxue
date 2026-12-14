@@ -44,11 +44,11 @@ https://github.com/user-attachments/assets/91fc4947-938a-4ca4-9fed-257aac4f7e9e
 
 ### [FormToPart Studio](https://github.com/jeromezhao-zhaojunxue/formtopart-studio) — AI-Assisted Drawing Review, 3D Modeling & Cutting Lists
 
-FormToPart Studio helps cabinetry and millwork teams catch drawing discrepancies before cutting materials, reducing the risk of costly rework.
+FormToPart Studio helps millwork shops turn a customer’s design PDF into **2D shop drawings, an editable 3D model, and an Excel cutting list**.
 
-The project includes a **Windows desktop application** and **[six reusable Codex skills](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/tree/main/Codex-skills)**. Teams can turn customer PDFs into reviewable 2D drawings, editable 3D models, and Excel cutting lists.
+When customers provide only a PDF, the shop has to reconstruct the design without the original AutoCAD files. Teams use FormToPart Studio to rebuild and verify the 2D plans and elevations, create a 3D model, then break it down into individual panels with dimensions and quantities for cutting.
 
-Separate agents create and check each drawing against the customer’s PDF. A designer reviews the 2D results and decides when to start 3D modeling.
+The project includes a **Windows desktop application** and **[six reusable Codex skills](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/tree/main/Codex-skills)**. Separate agents create and check drawings against the PDF. A designer reviews the results before starting 3D modeling.
 
 `OpenAI Agents SDK` `Python` `Codex Skills` `Multi-Agent Systems` `3D Modeling` `Windows`
 
