@@ -48,7 +48,7 @@ FormToPart Studio helps millwork shops turn a customer's design PDF into **2D sh
 
 When customers provide only PDF drawings without the original AutoCAD files, millwork shops must manually reconstruct designs and break them down into individual components for cutting. FormToPart Studio streamlines this process, helping reduce manual drafting effort and accelerate production preparation.
 
-Powered by the **OpenAI Agents SDK**, the solution includes a **Windows desktop application** and **[six reusable Codex skills](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/tree/main/Codex-skills)** for AI-assisted drawing generation, independent validation, and 3D modeling.
+Powered by the **OpenAI Agents SDK**, the solution includes a **[Windows desktop application](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/raw/refs/heads/main/FormToPart-Studio.exe)** and **[six reusable Codex skills](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/tree/main/Codex-skills)** for AI-assisted drawing generation, independent validation, and 3D modeling.
 
 **Customer Design PDF → 2D Shop Drawings → 3D Model → Excel Cutting List**
 
