@@ -53,7 +53,7 @@ Powered by the **OpenAI Agents SDK**, the solution includes a **[Windows desktop
 
 **Customer Design PDF → 2D Shop Drawings → 3D Model → Excel Cutting List**
 
-`OpenAI Agents SDK` `Python` `Codex Skills` `Multi-Agent Systems` `Harness` `3D Modeling` `Windows`
+`OpenAI Agents SDK` `Python` `Codex Skills` `Multi-Agent Systems` `Harness Engineering` `3D Modeling` `Windows`
 
 https://github.com/user-attachments/assets/56ea37af-b991-48ce-9274-f33ba5539508
 
