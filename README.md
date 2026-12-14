@@ -42,13 +42,15 @@ https://github.com/user-attachments/assets/91fc4947-938a-4ca4-9fed-257aac4f7e9e
 
 ## 🚀 Featured AI Project
 
-### [FormToPart Studio](https://github.com/jeromezhao-zhaojunxue/formtopart-studio) — AI-Assisted Drawing Review, 3D Modeling & Cutting Lists
+### [FormToPart Studio](https://github.com/jeromezhao-zhaojunxue/formtopart-studio) — AI-Powered Design Reconstruction for Millwork Manufacturing
 
-FormToPart Studio helps millwork shops turn a customer’s design PDF into **2D shop drawings, an editable 3D model, and an Excel cutting list**.
+FormToPart Studio helps millwork shops turn a customer's design PDF into **2D shop drawings, an editable 3D model, and an Excel cutting list**.
 
-When customers provide only a PDF, the shop has to reconstruct the design without the original AutoCAD files. Teams use FormToPart Studio to rebuild and verify the 2D plans and elevations, create a 3D model, then break it down into individual panels with dimensions and quantities for cutting.
+When customers provide only PDF drawings without the original AutoCAD files, millwork shops must manually reconstruct designs and break them down into individual components for cutting. FormToPart Studio streamlines this process, helping reduce manual drafting effort and accelerate production preparation.
 
-The project includes a **Windows desktop application** and **[six reusable Codex skills](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/tree/main/Codex-skills)**. Separate agents create and check drawings against the PDF. A designer reviews the results before starting 3D modeling.
+Powered by the **OpenAI Agents SDK**, the solution includes a **Windows desktop application** and **[six reusable Codex skills](https://github.com/jeromezhao-zhaojunxue/formtopart-studio/tree/main/Codex-skills)** for AI-assisted drawing generation, independent validation, and 3D modeling.
+
+**Customer Design PDF → 2D Shop Drawings → 3D Model → Excel Cutting List**
 
 `OpenAI Agents SDK` `Python` `Codex Skills` `Multi-Agent Systems` `3D Modeling` `Windows`
 
