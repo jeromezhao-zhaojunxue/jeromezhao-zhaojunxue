@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/91fc4947-938a-4ca4-9fed-257aac4f7e9e
 
 <a name="featured-ai-project"></a>
 
-## 🚀 Featured AI Project
+## 🚀 Open-Source AI Project
 
 ### [FormToPart Studio](https://github.com/jeromezhao-zhaojunxue/formtopart-studio) — AI-Powered Design Reconstruction for Millwork Manufacturing
 
