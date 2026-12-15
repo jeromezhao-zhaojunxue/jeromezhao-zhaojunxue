@@ -4,7 +4,7 @@
 
 **Agentic Systems · Enterprise AI Integration · Digital Transformation**
 
-[Open AI Course](#open-ai-course) · [Open-Source AI Project](#open-source-ai-project)
+[Public AI Course](#public-ai-course) · [Open-Source AI Project](#open-source-ai-project)
 
 ## About Me
 
@@ -24,8 +24,9 @@ Previously, I worked at SAP, Capgemini, Huawei, and Tianfu Jiangxi Laboratory, d
 | | National Senior Information Systems Project Manager |
 
 <a name="open-ai-course"></a>
+<a name="public-ai-course"></a>
 
-## 🎓 Open AI Course
+## 🎓 Public AI Course
 
 ### [Agentic System Building Methodology](https://github.com/jeromezhao-zhaojunxue/agentic-system-building-methodology)
 
